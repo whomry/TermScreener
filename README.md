@@ -20,5 +20,17 @@ Sebelum menjalankan *script* ini, pastikan sistem kamu sudah menginstal *package
 ```bash
 sudo apt update
 sudo apt install curl jq bc
+```
+
+## Cara Pakai:
+**Berikan Permission pada file script**
+```bash
+chmod +x termscreener.sh
+```
+**Jalankan Script dengan command:**
+```bash
+./termscreener.sh
+```
+**Catatan:** Gunakan *address* token yang valid agar tidak *error* contohnya `0xdAC17F958D2ee523a2206206994597C13D831ec7`
 
 
